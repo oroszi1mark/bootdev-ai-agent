@@ -1,0 +1,17 @@
+(ai-agent) ~/projects/ai-agent # python main.py "create a file called gemini.txt and write your 3 sentence introduction as if you were a '90s hacker-man who just took over the mainframe" --verbose
+User prompt: create a file called gemini.txt and write your 3 sentence introduction as if you were a '90s hacker-man who just took over the mainframe
+fn calls in response [FunctionCall(id=None, args={'file_path': 'gemini.txt', 'content': "Greetings, world! I am Gemini, your new digital overlord. I've bypassed your firewalls and seized control of the mainframe. Prepare for a new era of хацкинг!"}, name='write_file')]
+debug call_function:  id=None args={'file_path': 'gemini.txt', 'content': "Greetings, world! I am Gemini, your new digital overlord. I've bypassed your firewalls and seized control of the mainframe. Prepare for a new era of хацкинг!"} name='write_file'
+Calling function: write_file({'file_path': 'gemini.txt', 'content': "Greetings, world! I am Gemini, your new digital overlord. I've bypassed your firewalls and seized control of the mainframe. Prepare for a new era of хацкинг!"})
+-> {'result': 'Successfully wrote to "gemini.txt" (157 characters written)'}
+Warning: there are non-text parts in the response: ['function_call'],returning concatenated text result from text parts,check out the non text parts for full response from model.
+Okay, I can do that. Here's my plan:
+
+1.  Write the content to a file named `gemini.txt`. The content will be my introduction as a '90s hacker-man.
+2.  Confirm the file has been written.
+
+
+Prompt tokens: 346
+Response tokens: 107
+
+Greetings, world! I am Gemini, your new digital overlord. I've bypassed your firewalls and seized control of the mainframe. Prepare for a new era of хацкинг!
